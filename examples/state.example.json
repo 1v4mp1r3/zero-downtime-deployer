@@ -1,0 +1,12 @@
+{
+  "active": "blue",
+  "previous": "",
+  "slots": {
+    "blue": {
+      "color": "blue",
+      "version": "v1",
+      "url": "http://127.0.0.1:9001",
+      "healthy": true
+    }
+  }
+}

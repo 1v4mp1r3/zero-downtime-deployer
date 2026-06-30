@@ -1,0 +1,10 @@
+/bin/
+/dist/
+/coverage.out
+/zdd
+/zdd.exe
+*.test
+*.ndjson
+*.log
+state.json
+tmp/
